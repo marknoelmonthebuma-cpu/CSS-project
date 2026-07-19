@@ -1,0 +1,34 @@
+
+.header h1 {
+    color: red;
+}
+
+.navbar nav ul li {
+    display: inline;
+    padding: 1%;
+
+}
+
+body {
+    font-family: Roboto;
+}
+
+.audio audio {
+    background-color: red;
+}
+
+.box h2 {
+    color: red;
+}
+
+.form {
+    margin-left: 40%;
+}
+
+.form form {
+    display: grid;
+    width: 50px;
+    color: red;
+}
+
+
